@@ -1,0 +1,780 @@
+<!doctype html>
+<html itemscope itemtype="http://schema.org/Event">
+
+<head>
+    <title itemprop="name">WACCO 2021</title>
+    <meta charset="utf-8">
+    <meta name="author" content="WACCO 2021" />
+    <meta name="description" content="3rd Workshop on Attackers and Cyber-Crime Operations">
+    <meta name="viewport" content="width=device-width">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="generator" content="Hugo 0.55.6" />
+    <meta property="og:title" content="WACCO 2021" />
+    <meta property="og:description" content="Third Workshop on Attackers and Cyber-Crime Operations" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://wacco-workshop.org/" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="WACCO 2021" />
+    <meta name="twitter:description" content="3rd Workshop on Attackers and Cyber-Crime Operations" />
+    <link rel="shortcut icon" href="https://wacco-workshop.org/img/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="https://wacco-workshop.org/img/apple-touch-icon.png">
+    <link rel="stylesheet" type="text/css" href="./css/main.css">
+    <link rel="stylesheet" type="text/css" href="./css/minimal.css">
+    <link rel="stylesheet" type="text/css" href="./css/font-awesome.min.css">
+    <script src="js/bootstrap.min.js"></script>
+    <script>window.jQuery || document.write('<script src="https://wacco-workshop.org/js/jquery.js"><\/script>')</script>
+</head>
+
+<body>
+    <script>
+        /* script for dropdown*/
+    function myFunction() {
+      document.getElementById("myDropdown").classList.toggle("show");
+    }
+
+  // Close the dropdown if the user clicks outside of it
+  window.onclick = function(e) {
+    if (!e.target.matches('.dropdown-toggle')) {
+
+      var dropdowns = document.getElementsByClassName("dropdown-menu");
+      for (var d = 0; d < dropdowns.length; d++) {
+        var openDropdown = dropdowns[d];
+        if (openDropdown.classList.contains('show')) {
+          openDropdown.classList.remove('show');
+        }
+      }
+    }
+  }
+    </script>
+    <div class="global">
+
+        <head>
+        </head>
+        <nav id="nav">
+            <ul class="wrapper">
+                <li class="nav-item">
+                    <a href="#about" target="_self" title="About" class="nav-link">
+                        About
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#call" target="_self" title="Call for Papers" class="nav-link">
+                        Call for Papers
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#dates" target="_self" title="Important Dates" class="nav-link">
+                        Important Dates
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#accepted" target="_self" title="Accepted Papers" class="nav-link">
+                        Accepted Papers
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#program" target="_self" title="Program" class="nav-link">
+                        Program
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#review-model" target="_self" title="Review Model" class="nav-link">
+                        Review Model
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#submission" target="_self" title="Submission" class="nav-link">
+                        Submission
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#organization" target="_self" title="Organization" class="nav-link">
+                        Organization
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#venue" target="_self" title="Registration" class="nav-link">
+                        Registration
+                    </a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" data-toggle="dropdown" role="button" onclick="myFunction()" href="javascript:void(0)" aria-haspopup="true" aria-expanded="false">Past Editions</a>
+                    <ul class="dropdown-menu" id="myDropdown">
+                        <li><a class="dropdown-item" href="past/2020/index.html">WACCO 2020</a></li>
+                        <li><a class="dropdown-item" href="past/2019/index.html">WACCO 2019</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="https://twitter.com/waccoworkshop" target="_blank">
+                        <img src="twitterlogo2.png" width="20" height="15">
+                    </a>
+                    <a class="nav-link" href="https://www.ieee-security.org/TC/EuroSP2021/" target="_blank">EuroS&P</a>
+                </li>
+            </ul>
+        </nav>
+        <header class="header">
+            <div class="wrapper">
+                <h1 class="logo-name">
+                    <a class="logo-link" href="#" title="WACCO 2021" itemprop="name">WACCO 2021</a>
+                </h1>
+                <br /><br /><br />
+                <h2 class="tagline">3rd Workshop on Attackers and Cyber-Crime Operations</h2>
+                <h2 class="tagline">IEEE European Symposium on Security and Privacy 2021</h2>
+                <h2 class="tagline">September 7, 2021 - Virtual Conference</h2>
+                <div class="call-action-area">
+                </div>
+            </div>
+        </header>
+        <div class="content" id="content">
+            <div class="wrapper">
+                <section class="about" id="announcement" style="background-color:#BCD9E6; margin-top:10px; margin-bottom:10px">
+                    <p itemprop="description">
+                        <b style="font-size:20px">Important News - WACCO is co-hosted with CACOE</b><br />This year WACCO is co-hosted with the 2021 Workshop Cyber Range Technologies and Applications (CACOE). 
+                        <br>
+                        More info on CACOE can be found <a href="https://cacoe.ait.ac.at/" target="_blank">here</a>.
+                    </p>
+                </section>
+                <section class="about" id="about">
+                    <p itemprop="description">The emergence and commoditization of cyber-criminal activities calls for new empirical methods, measures, and technologies to quantify and understand offender operations across all forms of cyber-crime: from malware engineering and attack delivery, to running underground operations trading illegal goods such as drugs and illegal pornography, to spreading disinformation and planning (cyber-)terrorism operations. Without appropriate scientific measures of cyber-offender and attacker operations, capabilities, and resources, it remains impossible to derive sound policies, strategies and technologies that appropriately address realistic and evidence-based attacker and offender models. 
+                    </p>
+                    <p>
+                        The 3rd Workshop on Attackers and Cyber-Crime Operations (WACCO 2021) aims to provide a venue for research and discussion on cyber-criminal activities. WACCO 2021 is co-located with the <a href="https://www.ieee-security.org/TC/EuroSP2021/" target="_blank"> 6th IEEE European Symposium on Security and Privacy (EuroS&P 2021)</a>.
+                    </p>
+                </section>
+                <section class="call" id="call">
+                    <h3 class="section-title">Call for Papers</h3>
+                    <p>WACCO 2021 calls for all contributions aiming at providing methods, measures, metrics, and technologies or tools to quantitatively or qualitatively evaluate cyber-offenders and attackers from technical and non-technical angles. The workshop invites contributions from, but not limited to, the fields of computer science and computer security, criminology, psychology, law, and economics addressing this issue.</p>
+                    <p class="followlist">
+                        Topics of interest include, but are not limited to:</p>
+                    <ul style="padding-left: 5em;">
+                        <li class="pstyle">Empirical studies on attacker operations and communities</li>
+                        <li class="pstyle">Novel methods to perform attacker measurements at scale across several communities</li>
+                        <li class="pstyle">Cooperation and trust as a source of attackers’ effectiveness</li>
+                        <li class="pstyle">Attackers’ skill set</li>
+                        <li class="pstyle">Attackers’ operational security</li>
+                        <li class="pstyle">Measuring the spread of false information campaigns on social media</li>
+                        <li class="pstyle">Quantitative and qualitative methods to measure, track, and counter cybercrime</li>
+                        <li class="pstyle">Cybercrime measurement and networks</li>
+                        <li class="pstyle">Cybercrime policy</li>
+                        <li class="pstyle">Economics of cybercrime</li>
+                        <li class="pstyle">Profiling of cybercriminals</li>
+                        <li class="pstyle">Security metric design and evaluation</li>
+                        <li class="pstyle">Security patch measurement</li>
+                        <li class="pstyle">Statistical exploration and prediction of security incidents</li>
+                        <li class="pstyle">Open Source INTelligence (OSINT) and digital footprints</li>
+                    </ul>
+                    <br>
+                    <p>
+                        The workshop is co-located with the <a href="https://www.ieee-security.org/TC/EuroSP2021/" target="_blank"> 6th IEEE European Symposium on Security and Privacy (EuroS&P 2021)</a>.
+                    </p>
+                </section>
+                <section class="dates" id="dates">
+                    <h3 class="section-title">Important Dates</h3>
+                    <p class="followlist">All deadlines are <a href="https://www.timeanddate.com/time/zones/aoe" target="_blank">Anywhere on Earth (AoE = UTC-12h)</a>.</p>
+                    <table style="margin-left: 2em;">
+                        <br>
+                        <tbody>
+                            <tr>
+                                <td>Paper submission due</td>
+                                <td><del><span style="color:#777">
+                                            <font><b>May 7, 2021</b></font>
+                                        </span></del>&nbsp;<b>
+                                        <font color='red'>May 17, 2021 11:59 pm AoE</font>
+                                    </b>&nbsp;<ins><b>
+                                            <font color='red'>[EXTENDED]</font>
+                                        </b></ins></td>
+                            </tr>
+                            <tr>
+                                <td>Early rejection notification due</td>
+                                <td>June 16, 2021</td>
+                            </tr>
+                            <tr>
+                                <td>Rebuttal phase</td>
+                                <td>June 16-18, 2021</td>
+                            </tr>
+                            <tr>
+                                <td>Acceptance notice to authors</td>
+                                <td>July 2, 2021</font>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Publication-ready papers submitted</td>
+                                <td>July 16, 2021</font>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Virtual Workshop</td>
+                                <td>September 7, 2021</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+                <section class="accepted" id="accepted" style="padding-bottom:25px">
+                    <h3 class="section-title">Accepted Papers</h3>
+                    <h3 class="speech-title">Full Papers:</h3>
+                    <div class="schedule-tbl">
+                        <ul class="speakers-list">
+                            <li>
+                                <h3 class="speech-title">Get Rich or Keep Tryin' - Trajectories in dark net market vendor careers</h3>
+                                <h3 class="speakers-name">Tim Booij, Thijmen Verburgh, Federico Falconieri, and Rolf van Wegberg</h3>
+                            </li>
+                            <br>
+                            <li>
+                                <h3 class="speech-title">Exploring Cybercrime Disruption through Laboratory Experiments</h3>
+                                <h3 class="speakers-name">Lonie Sebagh, Jonathan Lusthaus, Edoardo Gallo, Federico Varese, and Sean Sirur</h3>
+                            </li>
+                            <br>
+                            <li>
+                                <h3 class="speech-title">Dissecting Social Engineering Attacks Through the Lenses of Cognition</h3>
+                                <h3 class="speakers-name">Pavlo Burda, Luca Allodi, and Nicola Zannone</h3>
+                            </li>
+                            <br>
+                            <li>
+                                <h3 class="speech-title">Cybercrime Specialization: An Exposé of a Malicious Android Obfuscation-as-a-Service</h3>
+                                <h3 class="speakers-name">Vit Sembera, Masarah Paquet-Clouston, Sebastian Garcia, and Maria-Jose Erquiaga</h3>
+                            </li>
+                            <br>
+                            <li>
+                                <h3 class="speech-title">Follow the money: The relationship between currency exchange and illicit behaviour in an underground forum</h3>
+                                <h3 class="speakers-name">Gilberto Atondo Siu, Ben Collier, and Alice Hutchings</h3>
+                            </li>
+                            <br>
+                            <li>
+                                <h3 class="speech-title">Modelling the Cybercrime Cascade Effect in Data Crime</h3>
+                                <h3 class="speakers-name">Maria Grazia Porcedda, and David S Wall</h3>
+                            </li>
+                            <br>
+                            <li>
+                                <h3 class="speech-title">The Impact of Adverse Events in Darknet Markets: an Anomaly Detection Approach</h3>
+                                <h3 class="speakers-name">Ziauddin Ursani, Claudia Peersman, Matthew Edwards, Chao Chen, and Awais Rashid</h3>
+                            </li>
+                            <br>
+                            <li>
+                                <h3 class="speech-title">Modelling Disruptive APTs targetting Critical Infrastructure using Military Theory</h3>
+                                <h3 class="speakers-name">Yoram Meijaard, Peter-Paul Meiler, and Luca Allodi</h3>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+                    <section class="program" id="program">
+                    <script src="./js/bootstrap.min.js"></script>
+                    <h3 class="section-title">Program</h3>
+                    <br>
+                    <p itemprop="description">The workshop will have live talks (15 minutes presentation + 5 minutes Q&A). We will run a modified version of REFSQ where authors are asked to bootstrap the discussion with questions to other fellow presenters in a session.
+                    </p>
+                    <div class="tab-content">
+                        <div class="tab-pane active">
+                            <div class="panel-group" id="welcome">
+                                <div class="panel panel-default">
+                                    <div class="panel-heading">
+                                        <div class="row">
+                                            <div class="col-md-6 pull-left">
+                                                <h3 class="panel-title">Welcome and opening remarks</h3>
+                                            </div>
+                                            <div class="col-md-6 pull-right">
+                                                <h3 class="panel-title text-right">10:00 - 10:10 (Timezone: CEST (UTC+02:00))</h3>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>  
+                            <div class="panel-group" id="session1">
+                                <div class="panel panel-default">
+                                    <div class="panel-heading">
+                                        <div class="row">
+                                            <div class="col-md-6 pull-left">
+                                                <h3 class="panel-title">Session 1: Cybercrime and experimentation</h3>
+                                            </div>
+                                            <div class="col-md-6 pull-right">
+                                                <h3 class="panel-title text-right">10:10 - 11:05 (Timezone: CEST (UTC+02:00))</h3>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="panel-body">
+                                        <div class="list-group-item">
+                                            <h3 class="speech-title">Exploring Cybercrime Disruption through Laboratory Experiments<br></h3>
+                                            <div class="col-md-6 pull-right">
+                                                <h3 class="panel-title text-right">10:10 - 10:30</h3>
+                                            </div>
+                                            <h3 class="speakers-name">Lonie Sebagh, Jonathan Lusthaus, Edoardo Gallo, Federico Varese, and Sean Sirur</h3>
+                                            <div id="collapse1" class="panel-collapse collapse">
+                                                <div class="panel-body-abstr">
+                                                    <p>
+                                                        Abstract
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="list-group-item">
+                                            <h3 class="speech-title">Dissecting Social Engineering Attacks Through the Lenses of Cognition<br></h3>
+                                            <div class="col-md-6 pull-right">
+                                                <h3 class="panel-title text-right">10:30 - 10:50</h3>
+                                            </div>
+                                            <h3 class="speakers-name">Pavlo Burda, Luca Allodi, and Nicola Zannone</h3>
+                                            <div id="collapse2" class="panel-collapse collapse">
+                                                <div class="panel-body-abstr">
+                                                    <p>
+                                                        Abstract
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="list-group-item">
+                                            <h3 class="speech-title">Break & Discussion</b><br></h3>
+                                            <div class="col-md-6 pull-right">
+                                                <h3 class="panel-title text-right">10:50 - 11:05</h3>
+                                            </div>
+                                        </div>
+                                        <div class="panel-footer">Session Chair: Alice Hutchings</div>
+                                    </div>
+                                </div>      
+                                </div>
+                                <div class="panel-group" id="session2">
+                                    <div class="panel panel-default">
+                                        <div class="panel-heading">
+                                            <div class="row">
+                                                <div class="col-md-6 pull-left">
+                                                    <h3 class="panel-title">Session 2: Modelling cybercrime and offensive operations</h3>
+                                                </div>
+                                                <div class="col-md-6 pull-right">
+                                                    <h3 class="panel-title text-right">11:05 - 12:00 (Timezone: CEST (UTC+02:00))</h3>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="panel-body">
+                                            <div class="list-group-item">
+                                                <h3 class="speech-title">Modelling the Cybercrime Cascade Effect in Data Crime<br></h3>
+                                                <div class="col-md-6 pull-right">
+                                                    <h3 class="panel-title text-right">11:05 - 11:25</h3>
+                                                </div>
+                                                <h3 class="speakers-name">Maria Grazia Porcedda, and David S Wall</h3>
+                                                <div id="collapse4" class="panel-collapse collapse">
+                                                    <div class="panel-body-abstr">
+                                                        <p>
+                                                            Abstract
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="list-group-item">
+                                                <h3 class="speech-title">Modelling Disruptive APTs targetting Critical Infrastructure using Military Theory<br></h3>
+                                                <div class="col-md-6 pull-right">
+                                                    <h3 class="panel-title text-right">11:25 - 11:45</h3>
+                                                </div>
+                                                <h3 class="speakers-name">Yoram Meijaard, Peter-Paul Meiler, and Luca Allodi</h3>
+                                                <div id="collapse5" class="panel-collapse collapse">
+                                                    <div class="panel-body-abstr">
+                                                        <p>
+                                                            Abstract
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="list-group-item">
+                                            <h3 class="speech-title">Break & Discussion</b><br></h3>
+                                            <div class="col-md-6 pull-right">
+                                                <h3 class="panel-title text-right">11:45 - 12:00</h3>
+                                            </div>
+                                        </div>
+                                            <div class="panel-footer">Session Chair: Sergio Pastrana</div>
+                                        </div>
+                                    </div>
+                                    </div>      
+                                    <div class="panel-group" id="session3">
+                                        <div class="panel panel-default">
+                                            <div class="panel-heading">
+                                                <div class="row">
+                                                    <div class="col-md-6 pull-left">
+                                                        <h3 class="panel-title">Session 3: Cybercrime ecosystem...</h3>
+                                                    </div>
+                                                    <div class="col-md-6 pull-right">
+                                                        <h3 class="panel-title text-right">12:00 - 12:40 (Timezone: CEST (UTC+02:00))</h3>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="panel-body">
+                                                <div class="list-group-item">
+                                                    <h3 class="speech-title">Follow the money: The relationship between currency exchange and illicit behaviour in an underground forum<br></h3>
+                                                    <div class="col-md-6 pull-right">
+                                                        <h3 class="panel-title text-right">12:00 - 12:20</h3>
+                                                    </div>
+                                                    <h3 class="speakers-name">Gilberto Atondo Siu, Ben Collier, and Alice Hutchings</h3>
+                                                    <div id="collapse7" class="panel-collapse collapse">
+                                                        <div class="panel-body-abstr">
+                                                            <p>
+                                                                Abstract
+                                                            </p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="list-group-item">
+                                                    <h3 class="speech-title">Get Rich or Keep Tryin' - Trajectories in dark net market vendor careers<br></h3>
+                                                    <div class="col-md-6 pull-right">
+                                                        <h3 class="panel-title text-right">12:20 - 12:40</h3>
+                                                    </div>
+                                                    <h3 class="speakers-name">Tim Booij, Thijmen Verburgh, Federico Falconieri, and Rolf van Wegberg</h3>
+                                                    <div id="collapse8" class="panel-collapse collapse">
+                                                        <div class="panel-body-abstr">
+                                                            <p>
+                                                                Abstract
+                                                            </p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="panel-footer">Session Chair: Luca Allodi</div>
+                                            </div>
+                                        </div>
+                                        </div>      
+                                        <div class="panel-group" id="lunchbreak">
+                                        <div class="panel panel-default">
+                                            <div class="panel-heading">
+                                                <div class="row">
+                                                    <div class="col-md-6 pull-left">
+                                                        <h3 class="panel-title">Discussion & lunch break</h3>
+                                                    </div>
+                                                    <div class="col-md-6 pull-right">
+                                                        <h3 class="panel-title text-right">12:40 - 14:10 (Timezone: CEST (UTC+02:00))</h3>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        </div>      
+                                        <div class="panel-group" id="session4">
+                                            <div class="panel panel-default">
+                                                <div class="panel-heading">
+                                                    <div class="row">
+                                                        <div class="col-md-6 pull-left">
+                                                            <h3 class="panel-title">Session 4: ...and Investigations</h3>
+                                                        </div>
+                                                        <div class="col-md-6 pull-right">
+                                                            <h3 class="panel-title text-right">14:10 - 15:00 (Timezone: CEST (UTC+02:00))</h3>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="panel-body">
+                                                    <div class="list-group-item">
+                                                        <h3 class="speech-title">Cybercrime Specialization: An Exposé of a Malicious Android Obfuscation-as-a-Service<br></h3>
+                                                        <div class="col-md-6 pull-right">
+                                                            <h3 class="panel-title text-right">14:10 - 14:30</h3>
+                                                        </div>
+                                                        <h3 class="speakers-name">Vit Sembera, Masarah Paquet-Clouston, Sebastian Garcia, and Maria-Jose Erquiaga</h3>
+                                                        <div id="collapse10" class="panel-collapse collapse">
+                                                            <div class="panel-body-abstr">
+                                                                <p>
+                                                                Abstract
+                                                                </p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="list-group-item">
+                                                        <h3 class="speech-title">The Impact of Adverse Events in Darknet Markets: an Anomaly Detection Approach<br></h3>
+                                                        <div class="col-md-6 pull-right">
+                                                            <h3 class="panel-title text-right">14:30 - 14:50</h3>
+                                                        </div>
+                                                        <h3 class="speakers-name">Ziauddin Ursani, Claudia Peersman, Matthew Edwards, Chao Chen, and Awais Rashid</h3>
+                                                        <div id="collapse12" class="panel-collapse collapse">
+                                                            <div class="panel-body-abstr">
+                                                                <p>
+                                                                Abstract 
+                                                                </p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="list-group-item">
+                                                        <h3 class="speech-title">Break & Discussion<br></h3>
+                                                        <div class="col-md-6 pull-right">
+                                                            <h3 class="panel-title text-right">14:50 - 15:00</h3>
+                                                        </div>
+                                                    </div>
+                                                    <div class="panel-footer">Session Chair: Sergio Pastrana</div>
+                                                </div>
+                                            </div>
+                                            </div>      
+                                            <div class="panel-group" id="keynote">
+                                            <div class="panel panel-default">
+                                                <div class="panel-heading">
+                                                    <div class="row">
+                                                        <div class="col-md-6 pull-left">
+                                                            <h3 class="panel-title">Keynote</h3>
+                                                        </div>
+                                                        <div class="col-md-6 pull-right">
+                                                            <h3 class="panel-title text-right">15:00 - 15:50 (Timezone: CEST (UTC+02:00))</h3>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="panel-body">
+                                                    <div class="list-group-item">
+                                                        <h3 class="speech-title">A deep dive in the deep web: Insights from ten years of online anonymous marketplace measurements - <a data-toggle="collapse" href="#collapse11">Abstract</a><br></h3>
+                                                        <div class="col-md-6 pull-right">
+                                                            <h3 class="panel-title text-right">15:00 - 15:40</h3>
+                                                        </div>
+                                                        <h3 class="speakers-name">Nicolas Christin</h3>
+                                                        <div id="collapse11" class="panel-collapse collapse">
+                                                            <div class="panel-body-abstr">
+                                                                <p>
+                                                                Founded in 2011, Silk Road was the first online anonymous marketplace,
+                                                                in which buyers and sellers could transact with anonymity guarantees
+                                                                far superior to those available in online or offline alternatives,
+                                                                thanks to the innovative use of cryptocurrencies and network
+                                                                anonymization.  Business on Silk Road, primarily involving narcotics
+                                                                trafficking, was brisk and before long competitors appeared. After
+                                                                Silk Road was taken down by law enforcement, a dynamic ecosystem of
+                                                                online anonymous marketplaces emerged. That ecosystem is highly
+                                                                active, to this day, and has been surprisingly resilient to multiple
+                                                                law enforcement take down operations as well as "exit scams," in which
+                                                                the operators of a marketplace abruptly abscond with any money left on
+                                                                the platform.
+
+                                                                I will describe insights gained from ten years of active measurement
+                                                                of the online anonymous market ecosystem. More precisely, I will
+                                                                highlight the scientific challenges in collecting such data at scale.
+                                                                I will discuss how overall revenues have steadily grown year after
+                                                                year, and describe the leading types of commerce taking place on these
+                                                                markets. I will then briefly focus on the role online anonymous
+                                                                markets play in cybercrime commoditization. Last, I will explain our
+                                                                efforts on matching a priori disparate vendor handles to unique
+                                                                individuals, and on detecting impersonation attacks. This will help me
+                                                                introduce some of the research avenues we are currently pursuing.
+                                                                </p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="list-group-item">
+                                                        <h3 class="speech-title">Break & Discussion<br></h3>
+                                                        <div class="col-md-6 pull-right">
+                                                            <h3 class="panel-title text-right">15:40 - 15:50</h3>
+                                                        </div>
+                                                    </div>
+                                                    <div class="panel-footer">Session Chair: Alice Hutchings</div>
+                                                </div>
+                                                </div>
+                                                </div>
+                                                <div class="panel-group" id="session5">
+                                                <div class="panel panel-default">
+                                                    <div class="panel-heading">
+                                                        <div class="row">
+                                                            <div class="col-md-6 pull-left">
+                                                                <h3 class="panel-title">Session 5: Cyber Range Technologies<br>CACOE Session, more info <a class="element content" href="https://cacoe.ait.ac.at/" target="_blank">here</a>.</h3>
+                                                            </div>
+                                                            <div class="col-md-6 pull-right">
+                                                                <h3 class="panel-title text-right">15:50 - 16:45 (Timezone: CEST (UTC+02:00))</h3>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="panel-body">
+                                                        <div class="list-group-item">
+                                                            <h3 class="speech-title">Cybersecurity Test Range for Autonomous Vehicle Shuttles<br></h3>
+                                                            <div class="col-md-6 pull-right">
+                                                                <h3 class="panel-title text-right">15:50 - 16:10</h3>
+                                                            </div>
+                                                            <h3 class="speakers-name">Andrew Roberts, Nikita Snetkov and Olaf Maennel</h3>
+                                                            <div id="collapse10" class="panel-collapse collapse">
+                                                                <div class="panel-body-abstr">
+                                                                    <p>
+                                                                    Abstract
+                                                                    </p>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="list-group-item">
+                                                            <h3 class="speech-title">Ontology-Based Scenario Modeling for Cyber Security Exercise<br></h3>
+                                                            <div class="col-md-6 pull-right">
+                                                                <h3 class="panel-title text-right">16:10 - 16:30</h3>
+                                                            </div>
+                                                            <h3 class="speakers-name">Shao-Fang Wen, Muhammad Mudassar Yamin and Basel Katt</h3>
+                                                            <div id="collapse10" class="panel-collapse collapse">
+                                                                <div class="panel-body-abstr">
+                                                                    <p>
+                                                                    Abstract
+                                                                    </p>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="list-group-item">
+                                                            <h3 class="speech-title">Break & Discussion<br></h3>
+                                                            <div class="col-md-6 pull-right">
+                                                                <h3 class="panel-title text-right">16:30 - 16:45</h3>
+                                                            </div>
+                                                        </div>
+                                                        <div class="panel-footer">Session Chair: Maria Leitner (University of Vienna), and Teodor Sommestad (Swedish Defence Research Agency)</div>
+                                                    </div>
+                                                </div>
+                                                </div>
+                                                </div>
+                                                <div class="panel-group" id="session6">
+                                                <div class="panel panel-default">
+                                                    <div class="panel-heading">
+                                                        <div class="row">
+                                                            <div class="col-md-6 pull-left">
+                                                                <h3 class="panel-title">Session 6: Cyber Range Applications<br>
+                                                                CACOE Session, more info <a href="https://cacoe.ait.ac.at/" target="_blank">here</a>.</h3>
+                                                            </div>
+                                                            <div class="col-md-6 pull-right">
+                                                                <h3 class="panel-title text-right">16:45 - 17:45 (Timezone: CEST (UTC+02:00))</h3>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="panel-body">
+                                                        <div class="list-group-item">
+                                                            <h3 class="speech-title">Success Factors for Designing a Cybersecurity Exercise on the Example of Incident Response<br></h3>
+                                                            <div class="col-md-6 pull-right">
+                                                                <h3 class="panel-title text-right">16:45 - 17:05</h3>
+                                                            </div>
+                                                            <h3 class="speakers-name">Sten Mäses, Kaie Maennel, Mascia Toussaint and Veronica Rosa</h3>
+                                                            <div id="collapse10" class="panel-collapse collapse">
+                                                                <div class="panel-body-abstr">
+                                                                    <p>
+                                                                    Abstract
+                                                                    </p>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="list-group-item">
+                                                            <h3 class="speech-title">Invited Talk: The Role of Testbeds in Cybersecurity Experimentation<br></h3>
+                                                            <div class="col-md-6 pull-right">
+                                                                <h3 class="panel-title text-right">17:05 - 17:35</h3>
+                                                            </div>
+                                                            <h3 class="speakers-name">Terry Benzel</h3>
+                                                            <div id="collapse10" class="panel-collapse collapse">
+                                                                <div class="panel-body-abstr">
+                                                                    <p>
+                                                                    Abstract
+                                                                    </p>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="list-group-item">
+                                                            <h3 class="speech-title">Farewell<br></h3>
+                                                            <div class="col-md-6 pull-right">
+                                                                <h3 class="panel-title text-right">17:35 - 17:45</h3>
+                                                            </div>
+                                                        </div>
+                                                        <div class="panel-footer">Session Chair: Maria Leitner (University of Vienna), and Teodor Sommestad (Swedish Defence Research Agency)</div>
+                                                    </div>
+                                            </div>
+                                        </div>  
+                                    </div>
+                    </section>
+                    <section class="review-model" id="review-model">
+                        <style type="text/css">
+                        del {
+                            color: red;
+                            text-decoration: line-through;
+                        }
+                        </style>
+                        <h3 class="section-title">Review Model</h3>
+                        <h4>Open reports</h4>
+                        <p class="followlist">
+                            WACCO promotes an open and transparent review process. Reviews of accepted papers will be published together with the papers and archived in a public github repository associated with WACCO. A link to that repository must be included in all accepted submissions. The reasons why WACCO implements an open report model are the following:
+                            <ul style="padding-left: 5em;">
+                                <li class="pstyle">It documents why the paper was considered positively to contribute to the larger scientific domain it pertains to;</li>
+                                <li class="pstyle">It provides a critique useful to better delineate research limitations and scope, which can be of particular benefit to young researchers and students alike;</li>
+                                <li class="pstyle">It provides a structural incentive for reviewers to write constructive and clear reviews;</li>
+                                <li class="pstyle">It provides a structural incentive for authors to implement reviewer recommendations for the camera-ready version of their paper;</li>
+                                <li class="pstyle">It provides a critical viewpoint for future work and research follow-ups;</li>
+                                <li class="pstyle">It provides additional transparency to the quality of the adopted review process and its outcomes.</li>
+                            </ul>
+                        </p>
+                        <h4>Early-reject and rebuttals</h4>
+                        <p class="followlist">
+                            Early rejections integrated with a rebuttal period have the combined benefit of:</p>
+                        <ul style="padding-left: 5em;">
+                            <li class="nstyle">Providing quick, constructive feedback to early-stage work that needs substantial improvement before acceptance;</li>
+                            <li class="nstyle">Alleviating voluntarily workload from the PC;</li>
+                            <li class="nstyle">Implement a communication channel between reviewers and authors enabling fairer evaluations.</li>
+                        </ul>
+                        <br>
+                        <p class="followlist">The review cycle at WACCO is therefore divided in two phases:
+                            <ul style="padding-left: 5em;">
+                                <li class="pstyle">1st phase: all submitted papers will receive at least two reviews; those for which the PC, after a discussion involving also the chairs, see no way forward will be given an early rejection notification together with the received reviews and a summary from the chairs on the reasons for the early rejection.</li>
+                                <li class="pstyle">2nd phase: all papers that are not early-rejected can optionally provide a rebuttal to address factual misunderstandings in the paper. The rebuttals will be read by the phase 1 reviewers, who can then modify or update their feedback, and will be in input to a third, new reviewer for an additional 2nd phase review.</li>
+                            </ul>
+                        </p>
+                    </section>
+                    <section class="submission" id="submission">
+                        <h3 class="section-title">Submission</h3>
+                        <p>
+                            WACCO encourages submission of full papers and position papers from academia, industry, and government. They should present interesting results for both theory and experimentation in the area of attacker and cyber-crime operations. We also particularly welcome independent reproduction of previous studies or experiments or negative results. We expect full papers to be of 10 pages in length (IEEE Format). Longer papers that document extensive experimentation are full in scope (which could be described in annex of the main body of the paper). Position papers of around 4 pages in length should present new open and interesting questions that the community should address or open questions that past research papers have not yet addressed. We expect position papers to be presented in panels or poster-platform sessions.
+                        </p>
+                        <h4>Anonymous submissions</h4>
+                        <p>Papers should be fully anonymized before review: author names or affiliations may not appear or be revealed in the text. Previous work of the authors should be referred to the third person. In the unusual case that an anonymous reference is not possible, the authors should blind the reference (e.g. “[x] Blinded citation to preserve submission anonymity”). Papers that are not properly anonymized may be desk rejected.<br>
+                            Submission of work that has been previously presented at conferences without proceedings, even if that work is associated with the names of the authors, or is published on online repositories such as ArXiv.org or SSRN, is allowed as long as the submission is fully anonymized. PC members that may recognize the work and its authors are asked to declare conflict on that paper and will not be assigned to it.</p>
+                        <h4>Publications</h4>
+                        <p>All papers will be published by IEEE CS and posted on the IEEE digital libraries. All authors of accepted papers are expected to present their paper at the workshop.</p>
+                        <h4>Submission site</h4>
+                        <p>Please submit your paper through EasyChair <a href="https://easychair.org/my/conference?conf=eurosp2021#">here</a>.</p>
+                    </section>
+                    <section class="organization" id="organization">
+                        <h3>Organization Committees</h3>
+                        <h4>Program Co-chairs</h4>
+                        <table style="margin-left: 2em;">
+                            <tr>
+                                <td><a href="https://lallodi.github.io/" target="_blank">Luca Allodi</a></td>
+                                <td>Eindhoven University of Technology</td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.cl.cam.ac.uk/~ah793/" target="_blank">Alice Hutchings</a></td>
+                                <td>University of Cambridge</td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.cl.cam.ac.uk/~sp849/" target="_blank">Sergio Pastrana</a></td>
+                                <td>University Carlos III of Madrid</td>
+                            </tr>
+                        </table>
+                        <h4>Publicity and Publication Co-chairs</h4>
+                        <table style="margin-left: 2em;">
+                            <tr>
+                                <td>Publicity Chair</td>
+                                <td><a href="https://pburda.win.tue.nl/" target="_blank">Pavlo Burda</a></td>
+                                <td>Eindhoven University of Technology</td>
+                            </tr>
+                            <tr>
+                                <td>Publication Chair</td>
+                                <td><a href="https://jcabrero.github.io/" target="_blank">José Cabrero Holgueras</a></td>
+                                <td>CERN and University Carlos III of Madrid</td>
+                            </tr>
+                            <tr>
+                                <td>Publicity Chair</td>
+                                <td><a href="https://michelecampobasso.github.io" target="_blank">Michele Campobasso</a></td>
+                                <td>Eindhoven University of Technology</td>
+                            </tr>
+                        </table>
+                        <h4>Program Committee</h4>
+                        <ul style="padding-left: 5em;">
+                            <li class="pstyle"><a href="https://www.cl.cam.ac.uk/~mb2312/" target="_blank">Maria Bada</a>, <i>University of Cambridge </i></li>
+                            <li class="pstyle"><a href="https://www.benoitdupont.net/en/benoit/bio/" target="_blank">Benoît Dupont</a>, <i>University of Montreal</i></li>
+                            <li class="pstyle"><a href="https://www.nscr.nl/en/author/rutger/" target="_blank">Rutger Leukfeldt</a>, <i>NSCR</i></li>
+                            <li class="pstyle"><a href="https://people.epfl.ch/rebekah.overdorf" target="_blank">Rebekah Overdorf</a>, <i>École Polytechnique Fédérale de Lausanne</i></li>
+                            <li class="pstyle"><a href="https://www.rand.org/about/people/r/romanosky_sasha.html" target="_blank">Sasha Romanosky</a>, <i>RAND</i></li>
+                            <li class="pstyle"><a href="https://seclab.bu.edu/people/gianluca/" target="_blank">Gianluca Stringhini</a>, <i>Boston University</i></li>
+                            <li class="pstyle"><a href="http://people.cs.vt.edu/gangwang/" target="_blank">Gang Wang</a>, <i>University of Illinois</i></li>
+                            <li class="pstyle"><a href="https://research.vu.nl/en/persons/m-weulen-kranenbarg" target="_blank">Marleen Weulen Kranenbarg</a>, <i>Vrije Universiteit Amsterdam </i></li>
+                            <li class="pstyle"><a href="https://ebcs.gsu.edu/profile/dmitry-zhdanov/" target="_blank">Dmitry Zhdanov</a>, <i>Georgia State University</i></li>
+                            <li class="pstyle"><a href="https://wills.co.tt/resume" target="_blank">Will Scott</a>, <i>University of Michigan</i></li>
+                            <li class="pstyle"><a href="http://homepage.tudelft.nl/t2e8z/" target="_blank">Carlos Gañán</a>, <i>Delft University of Technology</i></li>
+                            <li class="pstyle"><a href="https://distrinet.cs.kuleuven.be/people/tomv" target="_blank"> Tom Van Goethem</a>, <i>KU Leuven</i></li>
+                            <li class="pstyle"><a href="https://www.jorgeblascoalis.com/" target="_blank">Jorge Blasco Alís</a>, <i>Royal Holloway University of London</i></li>
+                            <li class="pstyle"><a href="https://www.cl.cam.ac.uk/~bjc63/" target="_blank">Ben Collier</a>, <i>University of Cambridge</i></li>
+                            <li class="pstyle"><a href="https://networks.imdea.org/team/imdea-networks-team/people/guillermo-suarez-tangil/" target="_blank">Guillermo Suarez-Tangil</a>, <i>IMDEA Networks Institute</i></li>
+                            <li class="pstyle"><a href="https://cosec.inf.uc3m.es/people/en/juan-tapiador.html" target="_blank">Juan Tapiador</a>, <i>University Carlos III of Madrid</i></li>
+                            <li class="pstyle"><a href="https://personal.cis.strath.ac.uk/d.thomas/" target="_blank">Daniel R. Thomas</a>, <i>University of Strathclyde</i></li>
+                            <li class="pstyle"><a href="https://giorgioditizio.github.io/" target="_blank">Giorgio Di Tizio</a>, <i>University of Trento</i></li>
+                            <li class="pstyle"><a href="https://www.veronicavaleros.com/" target="_blank">Veronica Valeros</a>, <i>Czech Technical University in Prague</i></li>
+                            <li class="pstyle"><a href="https://www.securitee.org/" target="_blank">Nick Nikiforakis</a>, <i>Stony Brook University</i></li>
+                            <li class="pstyle"><a href="https://industryofanonymity.com/" target="_blank">Jonathan Lusthaus</a>, <i>Oxford University</i></li>
+                            <li class="pstyle"><a href="https://www.jvdham.nl/" target="_blank">Jeroen van der Ham</a>, <i>NCSC</i></li>
+                        </ul>
+                        <br><br>
+                    </section>
+                    <section class="venue" id="venue" style="padding-bottom: none; border-bottom: none;">
+                        <h3 class="section-title">Registration</h3>
+                        <p>
+                            The workshop is co-located with the <a href="https://www.ieee-security.org/TC/EuroSP2021/" target="_blank"> 6th IEEE European Symposium on Security and Privacy (EuroS&P 2021)</a>. To register please visit the registration page of the main event.
+                        </p>
+                    </section>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
